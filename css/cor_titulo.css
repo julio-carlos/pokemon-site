@@ -1,0 +1,131 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif; /*Tipo da fonte*/
+    font-size: 150pt;  /*tamanho da fonte*/
+    color: yellow; /*cor da fonte*/
+    text-shadow: 2px 6px 1px blue; /*ex: 2px deslocamento lateral,2px deslocamento vertical ,2px espalhamento da fonte, a cor da fonte*/
+}
+h2 {
+    font-family: Arial, Helvetica, sans-serif; /*Tipo da fonte*/
+    font-size: 50pt;  /*tamanho da fonte*/
+    color: rgb(28, 27, 25); /*cor da fonte*/
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif; /*Tipo da fonte*/
+    font-size: 20pt;  /*tamanho da fonte*/
+    color: rgb(28, 27, 25); /*cor da fonte*/
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    text-align: justify;
+    
+}
+
+.poke {/* Atua no elemento <figure class="poke">.*/
+    position: relative; /* Permite posicionar elementos absolutos dentro dele (a legenda ficará sobre a imagem) */
+    display: inline-block;/* Faz cada poke ocupar só o espaço dele e ficar lado a lado com outros */
+    margin: 10px;/* Espaço externo entre um poke e outro */
+    
+}
+
+.poke img{/* Atua na tag <img> dentro do poke*/
+    width: 200px;/* Define a largura da imagem */
+    height: 200px;/* Define a altura da imagem */
+    display: block;/* Remove espaços extras abaixo da imagem e evita comportamento inline estranho */
+}
+
+.poke figcaption {/*  Atua na tag <figcaption>*/
+    position: absolute; /* Permite colocar o texto sobre a imagem */
+    top: 50%;/* Move o topo da legenda para o meio vertical do poke */
+    left: 50%;/* Move a legenda para o meio horizontal */
+    transform: translate(-50%, -50%);/* Ajusta o centro exato (sem isso fica deslocado) */
+    
+    background: rgba(0,0,0,0.6);/* Fundo preto com transparência */
+    color: white; /* Cor do texto */
+    padding: 8px 14px;/* Espaço interno da legenda */
+    border-radius: 6px;/* Cantos arredondados */
+
+    opacity: 0;  /* Começa invisível */
+    transition: 0.3s;/* Animação suave ao aparecer */
+}
+
+.poke:hover figcaption {/* Atua quando o mouse passa em cima do <figure class="poke">,detecta o mouse sobre o poke*/
+    opacity: 1;/* Quando o mouse passa no poke, a legenda aparece */
+}
+
+.todo {
+    background-image: url("../assets/fundo.png"); /* pega a imagem*/
+    background-color: rgba(255, 255, 255, 0.87);  /* branco com % de opacidade */
+    background-blend-mode: lighten;              /* mistura o overlay com a imagem */
+    display: flex;                 /* ativa o flexbox */
+    flex-direction: column;        /* organiza verticalmente */
+    justify-content: center;       /* centraliza verticalmente */
+    align-items: center;           /* centraliza horizontalmente */
+    
+    min-height: 100vh;             /* ocupa a tela inteira */
+    margin: 0;                     /* remove margens padrão do body */
+    
+    text-align: center;            /* centraliza texto dentro dos elementos */ 
+}
+
+.pokemon-escolha {
+    display: flex;           /* coloca os pokes lado a lado */
+    justify-content: center; /* centraliza horizontalmente */
+    flex-wrap: wrap;         /* quebra linha se não couber na tela */
+    margin: 20px 0;          /* espaço acima e abaixo */
+}
+
+footer {
+    background-color: #dddddd; /* cinza claro */
+    color: black;              /* letras pretas */
+    padding: 20px;               /* cria espaço  */
+    text-align: center;          /* alinha no centro  */
+    width: 100%;               /* ocupa toda a largura */
+    margin-top: 30px;            /* espaço fora do elemento */
+    border-top: 10px solid #ccc; /* linha sutil em cima do footer */
+}
+
+footer .footer-content p {
+    margin: 5px 0; /* espaço entre as linhas */
+    font-family: Arial, sans-serif; /* fonte legível */
+    text-align: center;/* centraliza horizontalmente */
+}
+
+#tabela {
+    font-family: Arial;
+    font-size: 18px;
+    text-align: justify;
+    padding: 5px;
+}
+
+.colunaum{
+    text-align: justify;
+    color: red;
+}
+
+.colunadois {
+    color: blue;
+}
+
+.colunatres {
+    color: green;
+}
+
+table {
+    border: 1px solid black;
+    border-spacing: 20px;   /* espaço entre células */
+    border-collapse: separate;
+    color: yellow;
+    border-spacing: 1px;
+}
+
+th {
+    color: black;
+
+}
+
+td {
+    border: 1px solid black;
+}

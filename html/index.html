@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aba com a pagina do site</title>
+    <link rel="stylesheet" href="../css/cor_titulo.css"></link>
+    <script>
+        window.dataLayer = window.dataLayer || [];// lembra de mudar o header tbm lerdao
+    </script>
+</head>
+<body>
+    <div class="todo">
+    <header id="cabecalho">
+    <hgroup>
+        <h1>Pokémon</h1>
+    </hgroup>
+    </header>
+    <figure>
+        <img src="../assets/todosgenum.jpg" width="700" height="400"><!-- lembrando que nao pode ser a melhor maneira de colocar imagem,o melhor é vetorizar -->
+        <img src="../assets/pikapika.webp" width="550" height="400"><!-- width(largura) e height (altura) -->
+    </figure> 
+<br/><br>
+<p>A franquia <a href="https://www.pokemon.com/br" target="_blank"><strong>Pokémon</strong></a> nasceu em <strong>1996</strong>, idealizada pelo desenvolvedor japonês <strong>Satoshi Tajiri</strong>, que teve a inspiração
+ao lembrar da sua infância colecionando insetos e explorando a <br/> natureza.A ideia era recriar essa sensação de descoberta
+e coleção em um mundo digital, onde jogadores poderiam capturar criaturas, treiná-las e trocá-las com amigos.
+O projeto <br/> foi desenvolvido pelo estúdio <a href="https://www.gamefreak.co.jp/" target="_blank"><strong>Game Freak</strong></a>, com apoio da <a href="https://www.nintendo.com/jp/index.html" target="_blank"><strong>Nintendo</strong></a>, e resultou no lançamento dos primeiros 
+jogos da série para o console portátil <strong>Game Boy</strong>.
+Os títulos iniciais,<br/> <strong>Pokémon Red e Green</strong>, apresentaram ao público um universo onde treinadores 
+viajam por diferentes regiões capturando criaturas chamadas <strong>Pokémon</strong>, batalhando entre si e <br/> registrando  
+espécies em uma enciclopédia chamada <strong>Pokédex</strong>. O diferencial do jogo estava na possibilidade de trocar <strong>Pokémon</strong>
+entre jogadores usando o cabo link do console, <br/> incentivando interação social e colaboração. Esse conceito inovador
+ajudou a transformar rapidamente a série em um fenômeno no <strong>Japão</strong> e, pouco depois, no mundo inteiro.
+<br/> O sucesso dos jogos levou à criação do <strong>anime Pokémon</strong>, que apresentou personagens icônicos como <strong>Ash e Pikachu</strong> e 
+ajudou a popularizar ainda mais a franquia<br/> internacionalmente. Em paralelo, surgiram cartas colecionáveis, filmes, 
+brinquedos, mangás e diversos outros produtos, consolidando <strong>Pokémon</strong> como uma das maiores marcas de <br/> entretenimento da
+história. Ao longo das décadas, a série continuou evoluindo com novas regiões, gerações de criaturas, mecânicas inéditas
+e gráficos mais modernos, mas sempre<br/>  manteve sua essência: explorar, fazer amigos, superar desafios e descobrir novos <strong>Pokémon</strong>.
+Hoje,<strong>Pokémon</strong> não é apenas um jogo, mas um fenômeno cultural global que atravessa<br/>  gerações, conecta jogadores ao redor do
+mundo e continua inspirando novos fãs com sua mensagem de aventura, amizade e descoberta.<br><br></p>
+<h2>Chegamos na Geração 10</h2>
+<h3>Conheça os três novos Pokémon iniciais da nova geração Gecqua, Pombon e Browt dos tipos Água, Fogo e Planta, respectivamente:</h3>
+</div>
+<div class="pokemon-escolha">
+<figure class="poke" onclick="mostrarInicial('gecqua')"><!--class agrupa elementos pra CSS -->
+    <img src="../assets/agua.png">
+    <figcaption>Gecqua</figcaption>
+</figure>
+
+<figure class="poke" onclick="mostrarInicial('pombon')">
+        <img src="../assets/fogo.png">
+        <figcaption>Pombon</figcaption>
+</figure>
+
+<figure class="poke" onclick="mostrarInicial('browt')">
+        <img src="../assets/planta.png">
+        <figcaption>Browt</figcaption>
+</figure>
+</div>
+<br><br><br><br>
+<div class="todo">
+<h3>Qual vai ser o seu inicial ?</h3>
+<p id="resultadoInicial"></p>
+<br><br><br><br>
+<h3>Tabela de Vantagens e Desvantagens dos Tipos Pokémon!</h3><br><br>
+<table id="tabela"><!--cria a tabela -->
+    <tr><!-- tr cria uma linha -->
+        <th>Tipo</th>
+        <th>Forte Contra</th><!-- th célula de título -->
+        <th>Fraco Contra</th>
+    </tr>
+    <tr><td class="colunaum">Normal</td><td class="colunadois">—</td><td class="colunatres">Fantasma, Lutador</td></tr><!-- td célula de dados -->
+    <tr><td class="colunaum">Fogo</td><td class="colunadois">Grama, Gelo, Inseto, Aço</td><td class="colunatres">Água, Rocha, Terra</td></tr>
+    <tr><td class="colunaum">Água</td><td class="colunadois">Fogo, Rocha, Terra</td><td class="colunatres">Elétrico, Grama</td></tr>
+    <tr><td class="colunaum">Grama</td><td class="colunadois">Água, Rocha, Terra</td><td class="colunatres">Fogo, Gelo, Venenoso, Voador, Inseto</td></tr>
+    <tr><td class="colunaum">Elétrico</td><td class="colunadois">Água, Voador</td><td class="colunatres">Terra</td></tr>
+    <tr><td class="colunaum">Gelo</td><td class="colunadois">Grama, Terra, Voador, Dragão</td><td class="colunatres">Fogo, Lutador, Rocha, Aço</td></tr>
+    <tr><td class="colunaum">Lutador</td><td class="colunadois">Normal, Gelo, Rocha, Aço, Sombrio</td><td class="colunatres">Voador, Psíquico, Fada</td></tr>
+    <tr><td class="colunaum">Venenoso</td><td class="colunadois">Grama, Fada</td><td class="colunatres">Terra, Psíquico</td></tr>
+    <tr><td class="colunaum">Terra</td><td class="colunadois">Fogo, Elétrico, Rocha, Venenoso, Aço</td><td class="colunatres">Água, Gelo, Grama</td></tr>
+    <tr><td class="colunaum">Voador</td><td class="colunadois">Grama, Lutador, Inseto</td><td class="colunatres">Elétrico, Gelo, Rocha</td></tr>
+    <tr><td class="colunaum">Psíquico</td><td class="colunadois">Lutador, Venenoso</td><td class="colunatres">Inseto, Fantasma, Sombrio</td></tr>
+    <tr><td class="colunaum">Inseto</td><td class="colunadois">Grama, Psíquico, Sombrio</td><td class="colunatres">Fogo, Voador, Rocha</td></tr>
+    <tr><td class="colunaum">Pedra</td><td class="colunadois">Fogo, Gelo, Voador, Inseto</td><td class="colunatres">Água, Planta, Lutador, Terra, Aço</td></tr>
+    <tr><td class="colunaum">Fantasma</td><td class="colunadois">Psíquico, Fantasma</td><td class="colunatres">Sombrio, Normal</td></tr>
+    <tr><td class="colunaum">Dragão</td><td class="colunadois">Dragão</td><td class="colunatres">Gelo, Dragão, Fada</td></tr>
+    <tr><td class="colunaum">Sombrio</td><td class="colunadois">Psíquico, Fantasma</td><td class="colunatres">Lutador, Inseto, Fada</td></tr>
+    <tr><td class="colunaum">Aço</td><td class="colunadois">Gelo, Rocha, Fada</td><td class="colunatres">Fogo, Lutador, Terra</td></tr>
+    <tr><td class="colunaum">Fada</td><td class="colunadois">Lutador, Dragão, Sombrio</td><td class="colunatres">Venenoso, Aço</td></tr>
+</table>
+</body>
+</html>
+<p>
+<h3>Confira abaixo o vídeo da icônica abertura do anime Pokémon, que marcou gerações de fãs ao redor do mundo:</h3><br><br><br><br>
+</p>
+
+<iframe width="1150" height="500" src="https://www.youtube.com/embed/mE8E3nT2U70" 
+title="Pokémon - 1ª Abertura | Português PT-BR/CC ⁴ᴷ⁶⁰" frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><br><br><br>
+<!-- width(largura) e height (altura) -->
+
+<h3>Atualmente, qual pseudo-lendário é o seu favorito?</h3><br><br>
+
+<form id="formPseudo">
+    <label><input type="radio" name="pseudo" value="dragonite"> Dragonite</label><!--class agrupa elementos pra CSS -->
+    <label><input type="radio" name="pseudo" value="tyranitar"> Tyranitar</label>
+    <label><input type="radio" name="pseudo" value="salamence"> Salamence</label>
+    <label><input type="radio" name="pseudo" value="metagross"> Metagross</label><!--radio :É um tipo de input que cria bolinhas de escolha única-->
+    <label><input type="radio" name="pseudo" value="garchomp"> Garchomp</label>
+    <label><input type="radio" name="pseudo" value="hydreigon"> Hydreigon</label>
+    <label><input type="radio" name="pseudo" value="goodra"> Goodra</label>
+    <label><input type="radio" name="pseudo" value="kommoo"> Kommo-o</label>
+    <label><input type="radio" name="pseudo" value="dragapult"> Dragapult</label>
+    <label><input type="radio" name="pseudo" value="baxcalibur"> Baxcalibur</label><br><br><!--label É uma etiqueta de texto para inputs-->
+  
+    <button type="button" onclick="mostrarPseudo()">Escolher</button>
+</form>
+  
+  <hr>
+  
+<p id="resultado"></p> <br><br><br><br>
+
+<h3>Qual é o seu Pokémon favorito?</h3>
+
+<!-- campo onde o usuário digita -->
+<input type="text" id="pokemonFav" placeholder="Digite aqui...">
+
+<!-- botão que executa o JavaScript -->
+<button onclick="mostrarFavorito()">Enviar</button>
+
+<br><br>
+
+<!-- local onde a mensagem aparecerá -->
+<div id="respostaFav"></div></p> <br><br><br><br>
+
+    <script src="../js/codigo_pseudo_form.js"></script> <!-- ../ significa voltar pasta -->
+    <script src="../js/codigo_form_inicial.js"></script>
+    <script src="../js/codigo_favorito.js"></script>
+    </div>
+
+    <footer> 
+        <div class="footer-content">
+            <p>Entre em contato:Ash ketchum</p>
+            <p>Email: contato@meusitepokemon.com</p>
+            <p>Telefone: (10) 99999-9999</p>
+            <a href="https://randompokemon.com/" target="_blank" id="link-random">Monte sua equipe aleatória!</a>
+            <p>© 2026 Meu Site Pokémon</p>
+        </div> 
+    </footer>
+    <script src="../js/codigo_dl.js"></script>
+</body>
+</html>
